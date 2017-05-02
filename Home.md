@@ -22,7 +22,7 @@ import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
 
-import com.eldoggo.displayapi.DisplayAPI;
+import com.stilbruch.displayapi.DisplayAPI;
 
 public class ExamplePlugin extends JavaPlugin {
 
@@ -64,11 +64,10 @@ public class ExamplePlugin extends JavaPlugin {
 			displayAPI.sendActionMessage(player, ChatColor.BOLD + "This actionbar is cool");
 			displayAPI.sendTabHeaderFooter(player, "mc.exampleserver.net\nWelcome " + ChatColor.RED + player.getName(), "Have fun!");
 			return true;
-			
+
 		} else {
 			return false;
 		}
 	}
 }
-
 ```
