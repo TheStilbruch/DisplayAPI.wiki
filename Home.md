@@ -62,7 +62,7 @@ public class ExamplePlugin extends JavaPlugin {
 			//Here is where most of the API stuff comes into play
 			displayAPI.sendTitle(player, ChatColor.GOLD + "You ran the example", ChatColor.YELLOW + "Good for you!", 10, 40, 10);
 			displayAPI.sendActionMessage(player, ChatColor.BOLD + "This actionbar is cool");
-			displayAPI.sendTabHeaderFooter(player, "mc.exampleserver.net\nWelcome " + ChatColor.RED + player.getName(), "Have fun!");
+			displayAPI.sendTablist(player, "mc.exampleserver.net\nWelcome " + ChatColor.RED + player.getName(), "Have fun!");
 			return true;
 
 		} else {
